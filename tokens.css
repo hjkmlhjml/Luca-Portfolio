@@ -1,0 +1,136 @@
+/* Luca Shapiro portfolio — tokens, layout, components. Light and dark themes. */
+
+@font-face {
+  font-family: "Public Sans";
+  src: url("assets/fonts/sans400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("assets/fonts/sans500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("assets/fonts/sans600.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("assets/fonts/mono400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Primitive tokens */
+  --color-paper-50: #fbfaf7;
+  --color-paper-100: #f4f1ea;
+  --color-paper-200: #e6e1d6;
+  --color-ink-900: #14181c;
+  --color-ink-700: #3c454d;
+  --color-ink-500: #5b656e;
+  --color-ink-950: #0e1114;
+  --color-ink-850: #171b1f;
+  --color-ink-750: #232a30;
+  --color-ink-400: #9aa4ad;
+  --color-orange-700: #b4470e;
+  --color-orange-300: #f0a46b;
+  --color-orange-950: #1f1206;
+  --color-clay-500: #918a7d;
+  --color-slate-400: #606d77;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+
+  --font-sans: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1rem;
+  --text-lg: 1.1875rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-3xl: clamp(3.25rem, 10.5vw, 8.25rem);
+
+  --leading-tight: 1.1;
+  --leading-snug: 1.3;
+  --leading-body: 1.6;
+
+  --duration-fast: 120ms;
+  --duration-base: 220ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --z-sticky: 100;
+  --z-skip: 200;
+
+  /* Semantic tokens — light */
+  --surface-canvas: var(--color-paper-50);
+  --surface-raised: #ffffff;
+  --surface-inset: var(--color-paper-100);
+  --surface-header: #fbfaf7;
+  --text-primary: var(--color-ink-900);
+  --text-secondary: var(--color-ink-700);
+  --text-muted: var(--color-ink-500);
+  --border-subtle: #ddd7cb;
+  --border-strong: #c7c0b2;
+  --border-control: var(--color-clay-500);
+  --accent: var(--color-orange-700);
+  --accent-hover: #8f3709;
+  --accent-contrast: #ffffff;
+  --focus-ring: #b4470e;
+}
+
+:root[data-theme="dark"] {
+  --surface-canvas: var(--color-ink-950);
+  --surface-raised: var(--color-ink-850);
+  --surface-inset: var(--color-ink-750);
+  --surface-header: #0e1114;
+  --text-primary: #eef1f0;
+  --text-secondary: #c3cbd0;
+  --text-muted: #9aa4ad;
+  --border-subtle: #2a3238;
+  --border-strong: #3c464e;
+  --border-control: var(--color-slate-400);
+  --accent: var(--color-orange-300);
+  --accent-hover: #f5b888;
+  --accent-contrast: var(--color-orange-950);
+  --focus-ring: var(--color-orange-300);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --surface-canvas: var(--color-ink-950);
+    --surface-raised: var(--color-ink-850);
+    --surface-inset: var(--color-ink-750);
+    --surface-header: #0e1114;
+    --text-primary: #eef1f0;
+    --text-secondary: #c3cbd0;
+    --text-muted: #9aa4ad;
+    --border-subtle: #2a3238;
+    --border-strong: #3c464e;
+    --border-control: var(--color-slate-400);
+    --accent: var(--color-orange-300);
+    --accent-hover: #f5b888;
+    --accent-contrast: var(--color-orange-950);
+    --focus-ring: var(--color-orange-300);
+  }
+}
