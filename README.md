@@ -79,7 +79,7 @@ GitHub Pages rebuilds in about 1–2 minutes. Refresh https://hjkmlhjml.github.i
 2. Clone your fork instead: `git clone https://github.com/<your-username>/Luca-Portfolio.git`
 3. Create a branch: `git checkout -b my-change`
 4. Commit and push as above, then open a Pull Request on the original repo.
-5. Ask Patrick to review and merge it. Merging to `main` publishes it.
+
 
 ## Checking a change before pushing
 
@@ -109,6 +109,4 @@ If you have the AI Rules repo cloned next to this one, run the policy check (opt
 
 The street address from the source resume is deliberately not published. Contact details on the page are New York, NY and (347) 971-1625.
 
-## Need help?
 
-Ask Patrick, or open an issue on the repo. A useful issue includes what you tried, what you expected, and what happened instead.
