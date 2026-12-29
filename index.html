@@ -10,9 +10,9 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/sans400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/sans600.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="tokens.css?v=4">
-  <link rel="stylesheet" href="styles.css?v=4">
-  <script src="main.js?v=4" defer></script>
+  <link rel="stylesheet" href="tokens.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=6">
+  <script src="main.js?v=6" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -28,6 +28,7 @@
         <span>Luca Shapiro</span>
       </a>
       <nav class="site-nav" aria-label="Sections">
+        <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
         <a href="#education">Education</a>
         <a href="#beyond" aria-label="Beyond the classroom">Beyond</a>
@@ -46,179 +47,169 @@
     </div>
   </header>
 
-  <main id="main">
-    <section class="hero wrap" id="top" aria-labelledby="hero-title">
-      <div class="hero-mark" aria-hidden="true"></div>
-      <p class="eyebrow">Computer Science, Baruch College · Class&nbsp;of&nbsp;2027</p>
-      <h1 id="hero-title">Luca Shapiro</h1>
-      <div class="hero-intro">
-        <p class="lede">I study computer science at Baruch College and I'm looking for an entry-level software engineering role. I swim the 200 butterfly for Baruch and play classical piano.</p>
+  <main id="main" class="wrap">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-lead">
+        <h1 id="hero-title">Luca Shapiro</h1>
+        <p class="hero-role"><strong>Computer science at Baruch College.</strong> Looking for an entry-level software engineering role.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#experience">View experience</a>
-          <a class="button button-secondary" href="#contact">Contact</a>
+          <a class="button button-primary" href="#contact">Contact</a>
+          <a class="button button-secondary" href="#projects">See projects</a>
         </div>
       </div>
-      <dl class="hero-facts">
-        <div>
-          <dt>Based in</dt>
-          <dd>New York, NY</dd>
-        </div>
-        <div>
-          <dt>Studying</dt>
-          <dd>Computer Science, minor in Italian</dd>
-        </div>
-        <div>
-          <dt>Graduating</dt>
-          <dd>2027</dd>
-        </div>
-      </dl>
-      <svg class="lane-rule" width="100%" height="12" aria-hidden="true" focusable="false">
-        <defs>
-          <pattern id="lane" width="28" height="12" patternUnits="userSpaceOnUse">
-            <path d="M0 6H28" stroke="currentColor" stroke-width="1"/>
-            <path d="M14 2V10" stroke="currentColor" stroke-width="1"/>
-          </pattern>
-        </defs>
-        <rect width="100%" height="12" fill="url(#lane)"/>
-      </svg>
+      <aside class="panel" aria-labelledby="glance-title">
+        <h2 id="glance-title">At a glance</h2>
+        <dl>
+          <div>
+            <dt>Based in</dt>
+            <dd>New York, NY</dd>
+          </div>
+          <div>
+            <dt>Studying</dt>
+            <dd>Computer Science, minor in Italian</dd>
+          </div>
+          <div>
+            <dt>Graduating</dt>
+            <dd class="num">2027</dd>
+          </div>
+        </dl>
+      </aside>
     </section>
 
-    <section class="section section-flush wrap" id="experience" aria-labelledby="experience-title">
+    <section class="section" id="projects" aria-labelledby="projects-title">
       <div class="section-head">
-        <h2 id="experience-title">Experience</h2>
-        <p>Lifeguarding at a spa and the 92nd Street Y: pool safety, rule enforcement, and incident response.</p>
+        <h2 id="projects-title">Projects</h2>
+        <p>Small web apps and data tools, all public on GitHub.</p>
       </div>
-      <ol class="entries">
-        <li class="entry">
-          <span class="entry-node" aria-hidden="true"></span>
-          <div class="entry-meta">
-            <p class="entry-date">Summer 2025 – Summer 2026</p>
-            <p class="entry-place">New York, NY</p>
-          </div>
-          <div class="entry-body">
-            <h3>Lifeguard, QC Spa</h3>
-            <ul>
-              <li>Supervised pool and spa areas for guests, enforcing safety rules and responding to incidents.</li>
-              <li>Held current lifeguard certifications throughout the season.</li>
-            </ul>
-          </div>
-        </li>
-        <li class="entry">
-          <span class="entry-node" aria-hidden="true"></span>
-          <div class="entry-meta">
-            <p class="entry-date">Summer 2023 – Summer 2025</p>
-            <p class="entry-place">92nd Street Y, New York, NY</p>
-          </div>
-          <div class="entry-body">
-            <h3>Lifeguard, 92nd Street Y (YM-YWHA)</h3>
-            <ul>
-              <li>Lifeguarded pools for members and youth programs across two summers.</li>
-              <li>Certified in CPR/AED for Professional Rescuers and First Aid (certificate 019DBTS).</li>
-              <li>Water Safety Instructor certification (certificate 01J0LSN).</li>
-            </ul>
-          </div>
-        </li>
-      </ol>
+      <div class="project-list">
+        <a class="project-row" href="https://hjkmlhjml.github.io/guess-the-country/" target="_blank" rel="noopener">
+          <h3>Guess the Country</h3>
+          <p>Daily geography game with seven clues, streaks, practice mode, and a shareable result.</p>
+          <span class="project-go">Play
+            <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10"/></svg>
+          </span>
+        </a>
+        <a class="project-row" href="https://github.com/hjkmlhjml/nba-mvp-race" target="_blank" rel="noopener">
+          <h3>NBA MVP race</h3>
+          <p>2026-27 player stats with an MVP model whose inputs and weights are shown on the page.</p>
+          <span class="project-go">GitHub
+            <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10"/></svg>
+          </span>
+        </a>
+        <a class="project-row" href="https://github.com/hjkmlhjml/3120-news-project" target="_blank" rel="noopener">
+          <h3>News topic tracker</h3>
+          <p>Keyword analysis over NYTimes article data, built for a course project.</p>
+          <span class="project-go">GitHub
+            <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10"/></svg>
+          </span>
+        </a>
+      </div>
     </section>
 
-    <section class="section wrap" id="education" aria-labelledby="education-title">
-      <div class="section-head">
-        <h2 id="education-title">Education</h2>
-        <p>Computer science at Baruch College with a minor in Italian. Before that, Clark University and Eleanor Roosevelt High School.</p>
-      </div>
-      <ol class="entries">
-        <li class="entry">
-          <span class="entry-node entry-node--now" aria-hidden="true"></span>
-          <div class="entry-meta">
-            <p class="entry-date">Sept 2023 – expected 2027</p>
-            <p class="entry-place">New York, NY</p>
-          </div>
-          <div class="entry-body">
-            <h3>Baruch College, Zicklin School of Business</h3>
-            <p class="entry-sub">Major in Computer Science, minor in Italian</p>
-            <ul>
-              <li>Named Scholar Athlete</li>
-              <li>Dean's List</li>
-            </ul>
-          </div>
-        </li>
-        <li class="entry">
-          <span class="entry-node" aria-hidden="true"></span>
-          <div class="entry-meta">
-            <p class="entry-date">2022 – 2023</p>
-            <p class="entry-place">Worcester, MA</p>
-          </div>
-          <div class="entry-body">
-            <h3>Clark University</h3>
-            <p class="entry-sub">Computer Science</p>
-            <ul>
-              <li>Recruited to Clark University's Men's Swimming and Diving team.</li>
-            </ul>
-          </div>
-        </li>
-        <li class="entry">
-          <span class="entry-node" aria-hidden="true"></span>
-          <div class="entry-meta">
-            <p class="entry-date">Graduated 2022</p>
-            <p class="entry-place">New York, NY</p>
-          </div>
-          <div class="entry-body">
-            <h3>Eleanor Roosevelt High School</h3>
-            <ul>
-              <li>Played piano in the concert band for all four years.</li>
-              <li>SAT: 760 Math (99th percentile), 730 English (99th percentile).</li>
-            </ul>
-          </div>
-        </li>
-      </ol>
-    </section>
+    <div class="split-section">
+      <section class="section split-col" id="experience" aria-labelledby="experience-title">
+        <div class="col-head">
+          <h2 id="experience-title">Experience</h2>
+          <p>Lifeguarding at a spa and the 92nd Street Y: pool safety, rule enforcement, and incident response.</p>
+        </div>
+        <div class="job">
+          <p class="job-date num">Summer 2025 – Summer 2026 · New York, NY</p>
+          <h3>Lifeguard, QC Spa</h3>
+          <ul>
+            <li>Supervised pool and spa areas for guests, enforcing safety rules and responding to incidents.</li>
+            <li>Held current lifeguard certifications throughout the season.</li>
+          </ul>
+        </div>
+        <div class="job">
+          <p class="job-date num">Summer 2023 – Summer 2025 · 92nd Street Y, New York, NY</p>
+          <h3>Lifeguard, 92nd Street Y (YM-YWHA)</h3>
+          <ul>
+            <li>Lifeguarded pools for members and youth programs across two summers.</li>
+            <li>Certified in CPR/AED for Professional Rescuers and First Aid (certificate 019DBTS).</li>
+            <li>Water Safety Instructor certification (certificate 01J0LSN).</li>
+          </ul>
+        </div>
+      </section>
 
-    <section class="section wrap" id="beyond" aria-labelledby="beyond-title">
+      <section class="section split-col" id="education" aria-labelledby="education-title">
+        <div class="col-head">
+          <h2 id="education-title">Education</h2>
+          <p>Computer science at Baruch College with a minor in Italian. Before that, Clark University and Eleanor Roosevelt High School.</p>
+        </div>
+        <div class="job">
+          <p class="job-date num">Sept 2023 – expected 2027 · New York, NY</p>
+          <h3>Baruch College, Zicklin School of Business</h3>
+          <p class="job-sub">Major in Computer Science, minor in Italian</p>
+          <ul>
+            <li>Named Scholar Athlete</li>
+            <li>Dean's List</li>
+          </ul>
+        </div>
+        <div class="job">
+          <p class="job-date num">2022 – 2023 · Worcester, MA</p>
+          <h3>Clark University</h3>
+          <p class="job-sub">Computer Science</p>
+          <ul>
+            <li>Recruited to Clark University's Men's Swimming and Diving team.</li>
+          </ul>
+        </div>
+        <div class="job">
+          <p class="job-date num">Graduated 2022 · New York, NY</p>
+          <h3>Eleanor Roosevelt High School</h3>
+          <ul>
+            <li>Played piano in the concert band for all four years.</li>
+            <li>SAT: 760 Math (99th percentile), 730 English (99th percentile).</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <section class="section" id="beyond" aria-labelledby="beyond-title">
       <div class="section-head">
         <h2 id="beyond-title">Beyond the classroom</h2>
         <p>Competitive swimming and classical piano, both of which take years of showing up.</p>
       </div>
-      <div class="two-col">
-        <article class="block">
+      <div class="records">
+        <article class="record-card">
           <h3>Swimming</h3>
-          <p class="block-note">Baruch College Men's Swimming and Diving · 200 butterfly</p>
-          <dl class="record">
+          <p class="record-note">Baruch College Men's Swimming and Diving · 200 butterfly</p>
+          <dl>
             <div>
-              <dt>2024</dt>
+              <dt class="num">2024</dt>
               <dd>Silver medalist, 200 butterfly, METS conference championship finals (17 colleges)</dd>
             </div>
             <div>
-              <dt>2023, 2024</dt>
+              <dt class="num">2023, 2024</dt>
               <dd>Part of Baruch's consecutive CUNY championships, and the 2024 METS championship</dd>
             </div>
             <div>
-              <dt>CUNY</dt>
+              <dt class="num">CUNY</dt>
               <dd>Repeated event medalist at the CUNY championships</dd>
             </div>
             <div>
-              <dt>2021</dt>
+              <dt class="num">2021</dt>
               <dd>8th, 200 butterfly (LCM), Junior Olympics</dd>
             </div>
             <div>
-              <dt>2020–21</dt>
+              <dt class="num">2020–21</dt>
               <dd>Top 20 Swimmers List, New York Metro area, 200 butterfly, YFD Flying Dolphins national squad</dd>
             </div>
           </dl>
         </article>
-        <article class="block">
+        <article class="record-card">
           <h3>Music</h3>
-          <p class="block-note">Classical piano</p>
-          <dl class="record">
+          <p class="record-note">Classical piano</p>
+          <dl>
             <div>
-              <dt>Levels 1–8</dt>
+              <dt class="num">Levels 1–8</dt>
               <dd>Music Achievement program, Royal Conservatory of Music, First Class Honors or better on every level</dd>
             </div>
             <div>
-              <dt>Silver</dt>
+              <dt class="num">Silver</dt>
               <dd>National Young Maestro Competition finalist competition, Lincoln Center</dd>
             </div>
             <div>
-              <dt>Concert band</dt>
+              <dt class="num">Concert band</dt>
               <dd>Piano, Eleanor Roosevelt High School, all four years</dd>
             </div>
           </dl>
@@ -226,37 +217,22 @@
       </div>
     </section>
 
-    <section class="section wrap" id="contact" aria-labelledby="contact-title">
-      <div class="section-head">
-        <h2 id="contact-title">Contact</h2>
-        <p>Open to entry-level software engineering roles and internships. The fastest way to reach me is by phone.</p>
+    <section class="contact-band" id="contact" aria-labelledby="contact-title">
+      <div class="contact-copy">
+        <h2 id="contact-title">Open to entry-level roles and internships.</h2>
+        <p>Message me on GitHub. I am based in New York.</p>
       </div>
-      <div class="contact-band">
-        <p class="contact-kicker">Call or text</p>
-        <p class="contact-phone">
-          <a href="tel:+13479711625">(347) 971-1625</a>
-          <button type="button" class="copy-button" id="copy-phone" data-copy="(347) 971-1625">
-            <span class="copy-label">Copy number</span>
-          </button>
-        </p>
-        <p class="contact-status" id="copy-status" role="status" aria-live="polite"></p>
-        <p class="contact-meta">New York, NY</p>
+      <div class="contact-phone">
+        <a href="https://github.com/hjkmlhjml" target="_blank" rel="noopener">github.com/hjkmlhjml</a>
+        <p>GitHub</p>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap footer-row">
-      <p class="footer-id">
-        <svg class="wordmark-mark" width="20" height="20" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
-          <rect width="64" height="64" rx="8" fill="#b4470e"/>
-          <path d="M18 16v32h26" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M38 30c4-6 8 8 12 2" fill="none" stroke="#f0a46b" stroke-width="4" stroke-linecap="round"/>
-        </svg>
-        <span>Luca Shapiro · New York, NY · 2026</span>
-      </p>
-      <p class="footer-links"><a href="#top">Back to top</a></p>
-      <p class="footer-colophon">Set in Public Sans and JetBrains Mono (SIL Open Font License 1.1).</p>
+      <p>Luca Shapiro, New York, NY, 2026</p>
+      <p>Set in Public Sans</p>
     </div>
   </footer>
 </body>

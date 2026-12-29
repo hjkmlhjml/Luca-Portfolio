@@ -81,58 +81,6 @@
     });
   }
 
-  /* Copy phone number */
-
-  var copyButton = document.getElementById("copy-phone");
-  var copyLabel = copyButton ? copyButton.querySelector(".copy-label") : null;
-  var copyStatus = document.getElementById("copy-status");
-  var phoneLink = document.querySelector(".contact-phone a");
-  var copyTimer = null;
-
-  function resetCopy() {
-    if (copyLabel) {
-      copyLabel.textContent = "Copy number";
-    }
-    if (copyStatus) {
-      copyStatus.textContent = "";
-    }
-  }
-
-  function copySucceeded() {
-    if (copyLabel) {
-      copyLabel.textContent = "Copied";
-    }
-    if (copyStatus) {
-      copyStatus.textContent = "Phone number copied";
-    }
-    window.clearTimeout(copyTimer);
-    copyTimer = window.setTimeout(resetCopy, 2000);
-  }
-
-  function copyFailed() {
-    if (copyStatus) {
-      copyStatus.textContent = "Couldn't copy. The number is selected so you can copy it.";
-    }
-    if (phoneLink && window.getSelection) {
-      var range = document.createRange();
-      range.selectNodeContents(phoneLink);
-      var selection = window.getSelection();
-      selection.removeAllRanges();
-      selection.addRange(range);
-    }
-  }
-
-  if (copyButton && copyLabel && copyStatus) {
-    copyButton.addEventListener("click", function () {
-      var value = copyButton.getAttribute("data-copy") || "";
-      if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
-        navigator.clipboard.writeText(value).then(copySucceeded, copyFailed);
-      } else {
-        copyFailed();
-      }
-    });
-  }
-
   /* Active section in the nav */
 
   var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a[href^="#"]'));
